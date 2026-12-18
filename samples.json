@@ -189,6 +189,31 @@
     }
   },
   {
+    "prefix": "biskit",
+    "icons": {
+      "soundwave": {
+        "body": "<g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"1.5\"><path d=\"M12 3V21M16.5 8V16\"/><path d=\"M3 10V14M7.5 6V18M21 10.5V13.5\"/></g>"
+      },
+      "close": {
+        "body": "<g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"1.5\"><path d=\"M7 7L17 17\"/><path d=\"M7 17L17 7\"/></g>"
+      },
+      "login": {
+        "body": "<g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"1.5\"><path d=\"M13 15L16 12L13 9\"/><path d=\"M3 12L16 12\"/><path d=\"M12 3C16.973 3 21 6.375 21 12C21 17.625 16.973 21 12 21\"/></g>"
+      },
+      "drop": {
+        "body": "<path fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" d=\"M20 14C20 18.418 16.418 22 12 22C7.582 22 4 18.418 4 14C4 7 11 2 12 2C13 2 20 7 20 14Z\"/>"
+      },
+      "check": {
+        "body": "<path fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"1.5\" d=\"M6 13L9.714 17L19 7\"/>"
+      },
+      "sort": {
+        "body": "<g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-width=\"1.5\"><path d=\"M3 7H21\"/><path d=\"M6 12H18\"/><path d=\"M10 17H14\"/></g>"
+      }
+    },
+    "width": 24,
+    "height": 24
+  },
+  {
     "prefix": "bitcoin-icons",
     "icons": {
       "exchange-outline": {
@@ -3072,22 +3097,22 @@
     "prefix": "kubai-line",
     "icons": {
       "activity": {
-        "body": "<path fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M3 12L7 12L9.5 4L14.5 20L17 12L21 12\"/>"
+        "body": "<path fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M2 12L6.5 12L9.25 4L14.75 20L17.5 12L22 12\"/>"
       },
       "arrow-up": {
-        "body": "<path fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M12 20.7L12 4.7M7 9.7L12 4.7L17 9.7\"/>"
+        "body": "<path fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M12 21.7L12 3.7M6.5 9.2L12 3.7L17.5 9.2\"/>"
       },
       "droplet": {
-        "body": "<path fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M12 2.7L17.293 10.128A6.5 6.5 0 1 1 6.707 10.128Z\"/>"
+        "body": "<path fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M12 2.3L17.915 9.889A7.5 7.5 0 1 1 6.085 9.889Z\"/>"
       },
       "italic": {
-        "body": "<path fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M10 4L18 4M14 4L10 20M6 20L14 20\"/>"
+        "body": "<path fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M9.5 3L21 3M14.5 3L9.5 21M3 21L14.5 21\"/>"
       },
       "chevron-down": {
-        "body": "<path fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M6 9.5L12 15.5L18 9.5\"/>"
+        "body": "<path fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M5 9L12 16L19 9\"/>"
       },
       "check": {
-        "body": "<path fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M4 11.785L9.617 17.402L20 5.998\"/>"
+        "body": "<path fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M2.991 11.784L9.316 18.11L20.991 5.29\"/>"
       }
     },
     "width": 24,
@@ -3798,6 +3823,31 @@
     }
   },
   {
+    "prefix": "nodo",
+    "icons": {
+      "flash": {
+        "body": "<path fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"1.5\" d=\"m13.5 3.75-9 9.75h6v6.75l9-9.75h-6Z\"/>"
+      },
+      "stairs": {
+        "body": "<path fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"1.5\" d=\"M3 16.25h4.5V12H12V7.75h4.5V3.5H21v17H3Z\"/>"
+      },
+      "bluetooth": {
+        "body": "<path fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"1.5\" d=\"m6.5 7.5 10.5 9-5 4.5V3l5 4.5-10.5 9\"/>"
+      },
+      "play": {
+        "body": "<path fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"1.5\" d=\"m7 4 12.5 8L7 20Z\"/>"
+      },
+      "check": {
+        "body": "<path fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"1.5\" d=\"m4.5 12.5 5 5L19.5 7\"/>"
+      },
+      "semicircle": {
+        "body": "<path fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"1.5\" d=\"M3 16.5a9 9 0 0 1 18 0Z\"/>"
+      }
+    },
+    "width": 24,
+    "height": 24
+  },
+  {
     "prefix": "nonicons",
     "icons": {
       "kotlin-16": {
@@ -4282,6 +4332,31 @@
     },
     "width": 8,
     "height": 8
+  },
+  {
+    "prefix": "pikaicons",
+    "icons": {
+      "alert-circle-duo-solid": {
+        "body": "<path fill=\"currentColor\" d=\"M12 2C6.477 2 2 6.477 2 12s4.477 10 10 10 10-4.477 10-10S17.523 2 12 2Z\" opacity=\".28\"/><path fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M12 12.624v-4m0 7.375h.01\"/>"
+      },
+      "search": {
+        "body": "<path fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"m21 21-6.05-6.05m0 0c2.734-2.734 2.734-7.166 0-9.9-2.734-2.734-7.166-2.734-9.9 0c-2.734 2.734-2.734 7.166 0 9.9 2.734 2.734 7.166 2.734 9.9 0Z\"/>"
+      },
+      "toggle-on-solid": {
+        "body": "<path fill=\"currentColor\" fill-rule=\"evenodd\" d=\"M1 12c0-4.418 3.582-8 8-8h6c4.418 0 8 3.582 8 8 0 4.418-3.582 8-8 8H9c-4.418 0-8-3.582-8-8Zm9 0c0-2.761 2.239-5 5-5 2.761 0 5 2.239 5 5c0 2.761-2.239 5-5 5-2.761 0-5-2.239-5-5Z\" clip-rule=\"evenodd\"/>"
+      },
+      "plus-duo-stroke": {
+        "body": "<path fill=\"currentColor\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M5 12h14\" opacity=\".28\"/><path fill=\"currentColor\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M12 19V5\"/>"
+      },
+      "key-left": {
+        "body": "<path fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M14 12c0 2.209 1.791 4 4 4 2.209 0 4-1.791 4-4c0-2.209-1.791-4-4-4-2.209 0-4 1.791-4 4Zm0 0H2v3m4-3v2\"/>"
+      },
+      "user-solid": {
+        "body": "<path fill=\"currentColor\" d=\"M12 2c-2.761 0-5 2.239-5 5 0 2.761 2.239 5 5 5c2.761 0 5-2.239 5-5 0-2.761-2.239-5-5-5Z\"/><path fill=\"currentColor\" d=\"M8 14c-2.761 0-5 2.239-5 5c0 1.657 1.343 3 3 3h12c1.657 0 3-1.343 3-3c0-2.761-2.239-5-5-5z\"/>"
+      }
+    },
+    "width": 24,
+    "height": 24
   },
   {
     "prefix": "pinhead",
